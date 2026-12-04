@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: 3DNav
+## Notes: Lightweight 3D In-Game Navigation Marker for WoW
+## Author: Community
+## Version: 1.0.0
+## SavedVariables: ThreeDNavDB
+
+3DNav.lua
